@@ -60,7 +60,7 @@ Minimum required Android version to use : 5.0 (Lollipop)
 
 Targeted Android OS: 9.0 (Pie)
 
-You can download it [here](https://play.google.com/store/apps/details?id=com.mathKids.app). safe way to obtain the app without suspicious modifications is to download it through the link given above! Other pages are unverified. Any information that user will add/generate through docAndCom is kept on local device storage and is not shared further without user's knowledge. App will never prompt for permissions.  docAndCom is NOT connecting to the Internet. If you wonder why there is no IOS version when flutter allows to build on both platforms with minimum changes, I don't own any IOS device to test the application.
+You can download Math Einstein [here](https://play.google.com/store/apps/details?id=com.mathKids.app). safe way to obtain the app without suspicious modifications is to download it through the link given above! Other pages are unverified. Any information that user will add/generate through Math Einstein is kept on local device storage and is not shared further without user's knowledge. App will never prompt for permissions.  Math Einstein do not need internet except for watching addition and subtraction strategies videos. If you wonder why there is no IOS version when flutter allows to build on both platforms with minimum changes, I don't own any IOS device to test the application.
 
 Math Einstein is a teacher approved app.
 
