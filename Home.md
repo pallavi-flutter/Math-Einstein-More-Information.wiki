@@ -9,6 +9,18 @@
 It involves study of number counting, addition using math strategies, subtraction using math strategies, addition and subtraction word problems, even odd numbers, number comparison, geometry, fraction, time and clock, money, measurement units (length, weight, volume), and graph.
 Within the school system, teachers find effective approaches and strategies that can help increase student’s mathematical knowledge and improve math outcomes. This app tries to summarize the same approaches.
 
+##Features
+
+- Topics explained with short explanations.
+- worksheet for every topic.
+- Short and easy videos for addition and subtraction strategies.
+- Answers can be checked while solving worksheets and test. 
+- Text to speech feature is present.
+- Generate bar charts and pie charts by user defined values.       
+- A small whiteboard for practicing shapes drawing. 
+- Test and worksheet scores can be checked.
+- 
+
 
 ## Screens
 
