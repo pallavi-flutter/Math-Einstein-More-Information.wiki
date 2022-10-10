@@ -1,11 +1,9 @@
 # Math-Einstein 
-
-As the name suggests it is an educational app that targets Android users. It is specially made for K - 2 grader kids to learn mathematics.
-Within the school system, teachers find effective approaches and strategies that can help increase student’s mathematical knowledge and improve math outcomes. This app tries to summarize the same approaches.
-  
 ![Screenshot_20221007-124659](https://user-images.githubusercontent.com/72234644/194674612-c5ed2869-6bb5-4bba-beb1-34c7095a46c6.jpg)
 
-
+As the name suggests, it is an educational app that targets Android users. It is specially made for K - 2 grader kids to learn mathematics.
+Within the school system, teachers find effective approaches and strategies that can help increase student’s mathematical knowledge and improve math outcomes. This app tries to summarize the same approaches.
+  
 
 ## Features
 
@@ -23,17 +21,17 @@ Within the school system, teachers find effective approaches and strategies that
 ## Screens
 
 
-![Screenshot_20221006-143929](https://user-images.githubusercontent.com/72234644/194673852-d6b38575-cf89-44e2-9a6d-92059a8d5663.jpg)
-![Screenshot_20221006-143950](https://user-images.githubusercontent.com/72234644/194673647-8deb38c1-676d-4ddc-834f-fe8e1671bcfa.jpg)
-![Screenshot_1649117264](https://user-images.githubusercontent.com/72234644/194674229-a44dacfa-dfad-48de-9d05-69089980ea8e.png)
-![Screenshot_20221006-144539](https://user-images.githubusercontent.com/72234644/194674107-8be418af-db9f-45bb-9e10-224a9713697a.jpg)
-![Screenshot_20221006-144217](https://user-images.githubusercontent.com/72234644/194674090-1a7cd682-cde2-45d4-96a6-69b407d9dda4.jpg)
+![Screenshot_20221006-143929](https://user-images.githubusercontent.com/72234644/194673852-d6b38575-cf89-44e2-9a6d-92059a8d5663.jpg)&nbsp;
+![Screenshot_20221006-143950](https://user-images.githubusercontent.com/72234644/194673647-8deb38c1-676d-4ddc-834f-fe8e1671bcfa.jpg)&nbsp;
+![Screenshot_1649117264](https://user-images.githubusercontent.com/72234644/194674229-a44dacfa-dfad-48de-9d05-69089980ea8e.png)&nbsp;
+![Screenshot_20221006-144539](https://user-images.githubusercontent.com/72234644/194674107-8be418af-db9f-45bb-9e10-224a9713697a.jpg)&nbsp;
+![Screenshot_20221006-144217](https://user-images.githubusercontent.com/72234644/194674090-1a7cd682-cde2-45d4-96a6-69b407d9dda4.jpg)&nbsp;
 ![Screenshot_20221006-144638](https://user-images.githubusercontent.com/72234644/194675027-41247fbd-ca9d-42ee-9cc4-9d888697fa2c.jpg)
-![Screenshot_20221006-144713](https://user-images.githubusercontent.com/72234644/194675041-296c614b-44db-4756-86b4-72d9238afa67.jpg)
-![Screenshot_20221006-144845](https://user-images.githubusercontent.com/72234644/194675110-befce56c-40e2-4c1f-bbce-740833e38af2.jpg)
-![Screenshot_20221006-145021](https://user-images.githubusercontent.com/72234644/194675114-6f6b65c1-4230-42db-afbc-ec96f59821e8.jpg)
-![Screenshot_20221006-145132](https://user-images.githubusercontent.com/72234644/194675128-922991a1-8294-469e-8b70-e8c1dd87e2c7.jpg)
-![Screenshot_1649116998](https://user-images.githubusercontent.com/72234644/194675145-fd0dfe14-aedf-4a43-8380-8c4cf723d1ee.png)
+![Screenshot_20221006-144713](https://user-images.githubusercontent.com/72234644/194675041-296c614b-44db-4756-86b4-72d9238afa67.jpg)&nbsp;
+![Screenshot_20221006-144845](https://user-images.githubusercontent.com/72234644/194675110-befce56c-40e2-4c1f-bbce-740833e38af2.jpg)&nbsp;
+![Screenshot_20221006-145021](https://user-images.githubusercontent.com/72234644/194675114-6f6b65c1-4230-42db-afbc-ec96f59821e8.jpg)&nbsp;
+![Screenshot_20221006-145132](https://user-images.githubusercontent.com/72234644/194675128-922991a1-8294-469e-8b70-e8c1dd87e2c7.jpg)&nbsp;
+![Screenshot_1649116998](https://user-images.githubusercontent.com/72234644/194675145-fd0dfe14-aedf-4a43-8380-8c4cf723d1ee.png)&nbsp;
 ![Screenshot_20221006-144404](https://user-images.githubusercontent.com/72234644/194675340-006cde6e-2ab1-4184-b6b7-89d16e3039b8.jpg)
 
 
