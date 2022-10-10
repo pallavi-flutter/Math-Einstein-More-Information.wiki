@@ -9,12 +9,12 @@ Within the school system, teachers find effective approaches and strategies that
 
 - Topics explained with short explanations.
 - Practice worksheet for every topic.
+- Quick validation on worksheet
 - Videos for addition and subtraction strategies.
-- Answers can be checked while solving worksheets and test. 
 - Text to speech for nonreaders.
-- Generate bar charts and pie charts by user defined values.       
-- A small whiteboard for practicing shapes drawing. 
-- Test and worksheet scores can be checked.
+- Interactive charts.       
+- whiteboard for drawing practicing and draft . 
+- Track progress.
 
 
 
