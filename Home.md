@@ -8,10 +8,10 @@ Within the school system, teachers find effective approaches and strategies that
 ## Features
 
 - Topics explained with short explanations.
-- worksheet for every topic.
-- Short and easy videos for addition and subtraction strategies.
+- Practice worksheet for every topic.
+- Videos for addition and subtraction strategies.
 - Answers can be checked while solving worksheets and test. 
-- Text to speech feature is present.
+- Text to speech for nonreaders.
 - Generate bar charts and pie charts by user defined values.       
 - A small whiteboard for practicing shapes drawing. 
 - Test and worksheet scores can be checked.
