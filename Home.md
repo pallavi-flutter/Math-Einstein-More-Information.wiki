@@ -9,7 +9,7 @@
 It involves study of number counting, addition using math strategies, subtraction using math strategies, addition and subtraction word problems, even odd numbers, number comparison, geometry, fraction, time and clock, money, measurement units (length, weight, volume), and graph.
 Within the school system, teachers find effective approaches and strategies that can help increase student’s mathematical knowledge and improve math outcomes. This app tries to summarize the same approaches.
 
-##Features
+## Features
 
 - Topics explained with short explanations.
 - worksheet for every topic.
