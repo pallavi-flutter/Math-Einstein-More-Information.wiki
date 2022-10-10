@@ -1,1 +1,0 @@
-Math Einstein is teacher approved app
