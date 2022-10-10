@@ -44,9 +44,9 @@ Within the school system, teachers find effective approaches and strategies that
 Flutter 2.0.2
 
 ## Tested on 
-Samsung galaxy S9 plus
-Motorola E5
-Pixel 5 API 30 emulator
+- Samsung galaxy S9 plus
+- Motorola E5
+- Pixel 5 API 30 emulator
 
 
 ## Used libraries
