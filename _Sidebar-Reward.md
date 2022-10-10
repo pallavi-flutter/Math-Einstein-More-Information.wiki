@@ -4,15 +4,15 @@
 
 It includes
 
-1. Numbers counting
-2. Addition strategies
-3. Subtraction strategies
-4. Addition and subtraction word problems
-5. Even and odd numbers
-6. Number comparison (< = >)
-7. Geometry
-8. Fraction
-9. Clock and time
-10. Money
-11. Measurement
-12 Graph
+- Numbers counting
+- Addition strategies
+- Subtraction strategies
+- Addition and subtraction word problems
+- Even and odd numbers
+- Number comparison (< = >)
+- Geometry
+- Fraction
+- Clock and time
+- Money
+- Measurement
+- Graph
