@@ -1,13 +1,12 @@
 # Math-Einstein 
 
- Math Einstein app is specially made for K - 2 grader kids.
+As the name suggests is an educational app that targets Android users. It is specially made for K - 2 grader kids to learn mathematics.
+Within the school system, teachers find effective approaches and strategies that can help increase student’s mathematical knowledge and improve math outcomes. This app tries to summarize the same approaches.
   
 ![Screenshot_20221007-124659](https://user-images.githubusercontent.com/72234644/194674612-c5ed2869-6bb5-4bba-beb1-34c7095a46c6.jpg)
 
 ![android-download-badge](https://user-images.githubusercontent.com/72234644/194668965-cbb3e7ff-50fa-478e-8922-e81877fc7adc.png)
 
-It involves study of number counting, addition using math strategies, subtraction using math strategies, addition and subtraction word problems, even odd numbers, number comparison, geometry, fraction, time and clock, money, measurement units (length, weight, volume), and graph.
-Within the school system, teachers find effective approaches and strategies that can help increase student’s mathematical knowledge and improve math outcomes. This app tries to summarize the same approaches.
 
 ## Features
 
@@ -19,7 +18,7 @@ Within the school system, teachers find effective approaches and strategies that
 - Generate bar charts and pie charts by user defined values.       
 - A small whiteboard for practicing shapes drawing. 
 - Test and worksheet scores can be checked.
-- 
+
 
 
 ## Screens
@@ -71,9 +70,8 @@ Flutter 2.0.2
 ## Download & info
 Minimum required Android version to use : 5.0 (Lollipop)
 
-Targeted Android OS: 9.0 (Pie)
 
-You can download Math Einstein [here](https://play.google.com/store/apps/details?id=com.mathKids.app). safe way to obtain the app without suspicious modifications is to download it through the link given above! Other pages are unverified. Any information that user will add/generate through Math Einstein is kept on local device storage and is not shared further without user's knowledge. App will never prompt for permissions.  Math Einstein do not need internet except for watching addition and subtraction strategies videos. If you wonder why there is no IOS version when flutter allows to build on both platforms with minimum changes, I don't own any IOS device to test the application.
+You can download Math Einstein app [here](https://play.google.com/store/apps/details?id=com.mathKids.app). safe way to obtain the app without suspicious modifications is to download it through the link given above! Other pages are unverified. Any information that user will add/generate through Math Einstein is kept on local device storage and is not shared further without user's knowledge. App will never prompt for permissions.  Math Einstein do not need internet except for watching addition and subtraction strategies videos. If you wonder why there is no IOS version when flutter allows to build on both platforms with minimum changes, I don't have any IOS device to test the application.
 
 Math Einstein is a teacher approved app.
 
